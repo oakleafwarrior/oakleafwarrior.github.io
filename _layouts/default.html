@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>{% include head.html %}</head>
-  <body>
+  <body{% if page.sidebar %} class="has-sidebar"{% endif %}>
     {% include nav.html %}
     <main class="content">
       {{ content }}

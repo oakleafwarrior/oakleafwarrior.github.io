@@ -1,40 +1,40 @@
 ---
 title: Alex Olhava
 hide_title: true
+sidebar: true
 ---
 
 <!--
-Everything inside this <div class="profile"> block sits alongside the photo:
-name, intro line, contact links, research interests. Anything after the closing
-</div> runs the full width of the page, below the block.
+The left column (photo + contact links) is the <aside class="sidebar"> below;
+everything inside <div class="about-main"> is the text column beside it.
+On narrow screens the sidebar stacks above the text.
 
-Photo size and page width are both single knobs in assets/css/style.css:
-  --photo    width of the picture   (currently 220px)
-  --measure  width of the text column (currently 46rem) — lower it for wider margins
+Sidebar width (= photo width) and text-column width are knobs in assets/css/style.css:
+  --photo    sidebar / photo width
+  --measure  width of the text column
 -->
 
-<div class="profile" markdown="0">
-  <img src="{{ '/assets/img/profile.jpeg' | relative_url }}" alt="Photo of Alex Olhava">
-  <div class="intro" markdown="1">
+<div class="about" markdown="0">
+  <aside class="sidebar">
+    <img src="{{ '/assets/img/profile.jpeg' | relative_url }}" alt="Photo of Alex Olhava">
+    <ul class="links">
+      <li><a href="mailto:{{ site.email }}">Email</a></li>
+      <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+      <li><a href="{{ site.github }}">GitHub</a></li>
+      <!-- <li><a href="{{ '/assets/files/cv.pdf' | relative_url }}">CV</a></li> -->
+    </ul>
+  </aside>
+  <div class="about-main" markdown="1">
 
-# Alex Olhava
+# About me
 
 <!-- One or two sentences: who you are, where you are, what you work on. -->
 I'm a mathematics PhD student at Northwestern University working in probability theory.
 
-<ul class="links">
-  <li>alex dot olhava at gmail dot com</li>
-  <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
-  <!-- <li><a href="{{ '/assets/files/cv.pdf' | relative_url }}">CV</a></li> -->
-</ul>
-
 ## Research interests
 
 <!-- Replace with the real list. Keep it to a handful of lines. -->
-I am broadly interested in probability and statistics of high dimensional systems (spin models, random matrices, random graphs) and applications towards machine learning. As an undergraduate, I worked on random matrix theory under Vadim Gorin at UC Berkeley. Recently, I have also been interested in mechanistic interpretability of LMs.
-
-  </div>
-</div>
+I am broadly interested in probability and statistics of high dimensional systems (spin models, random matrices, random graphs) and applications towards machine learning. I also currently work on AI safety research focusing on model collusion at Lida/SPAR. As an undergraduate, I worked on random matrix theory under Vadim Gorin at UC Berkeley.
 
 
 ## A few personal facts
@@ -54,4 +54,8 @@ Occasionally I write [poetry]({{ '/poetry/' | relative_url }}) which I may infre
 - [Yuhan Jiang](https://math.berkeley.edu/~jyh/)
 - [Serkan Salik](https://serkansalik.github.io/)
 - [Julie Shields](https://juliptic.github.io)
+- [David Stephens](https://davidstephens1104-hash.github.io/)
+</div>
+
+  </div>
 </div>
