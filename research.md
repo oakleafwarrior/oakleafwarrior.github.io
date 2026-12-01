@@ -18,11 +18,12 @@ Two rules for the comments below; breaking either one silently mangles the page.
      the page.
 -->
 
-<!--
+
 ## Publications
 
-- **Nothing yet**
--->
+### AI Safety
+- **More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms**, with Tan et at. *Preprint*, 2026. [https://arxiv.org/abs/2611.39412](#)
+
 
 <!--
 Format for a real entry:
