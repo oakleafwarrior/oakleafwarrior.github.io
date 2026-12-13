@@ -22,7 +22,11 @@ Two rules for the comments below; breaking either one silently mangles the page.
 ## Publications
 
 ### AI Safety
-- **More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms**, with Tan et at. *[arXiv preprint](https://arxiv.org/abs/2611.39412)*, 2026.
+- **More than Independent: Salience and Precedent in Schelling Point Collusion within LLM Swarms**, with Tan et al. *[arXiv preprint](https://arxiv.org/abs/2611.39412)*, 2026.
+
+- **Evaluating Activation Oracles as Multi-Agent Monitors for Collusion** with Mangal et al. *AAAI 2027 Workshop WMAC*, 2026 (preprint to be posted soon).
+
+- **Secrets in the Workspace: Training-Free White-Box Audits of Colluding Agents** with Roldan et al. *AAAI 2027 Workshop WMAC*, 2026 (preprint to be posted soon).
 
 
 <!--
