@@ -66,17 +66,14 @@ So enjoy those final minutes
 </article>
 
 <article class="poem-entry">
-<h2 class="poem-title">Artifacts</h2>
+<h2 class="poem-title">Summer Days</h2>
 <p class="poem-meta">2026</p>
 <div class="poem">
-Walking through a museum you see
-messages and visions all now
-frozen in artifacts, now alone.
-What matters how you got there for
-every train bus and car somehow
-are the same. Each afixed with a window.
-And when illuminated, your reflection
-looks back from the dark.
+It will surprise you, I suppose.
+After that last seventy degree day
+that I will flee like the summer.
+Warmth begets warmth, and all
+those fallen leaves will fall yet again.
 </div>
 </article>
 
